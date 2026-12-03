@@ -19,8 +19,8 @@
 ## 🛠 Tech Stack
 
 **Languages:**  
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=yellow)
 
 **AI & Data:**  
@@ -46,7 +46,6 @@
 
 [![LeetCode](https://img.shields.io/badge/LeetCode-abhey_2905-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/abhey_2905)  
 [![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-gabhey6vxi-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white)](https://www.geeksforgeeks.org/profile/gabhey6vxi)  
-[![Codeforces](https://img.shields.io/badge/Codeforces-gabhey2005-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/gabhey2005)  
 [![Codolio](https://img.shields.io/badge/Codolio-Abhi2839-00599C?style=for-the-badge&logo=coder&logoColor=white)](https://codolio.com/profile/Abhi2839)  
 
 ---
