@@ -6,10 +6,12 @@
 
 ## 📌 About Me
 
+- 🎓 B.Tech in **Computer Science and Engineering** at **Lovely Professional University**
+- 📊 Currently maintaining a **CGPA of 8.43**
 - 🔭 Currently building **AI applications and machine-learning projects**
-- 🌱 Exploring **Advanced Machine Learning and AI applications**
+- 🌱 Exploring **Advanced Machine Learning, Generative AI, and AI agents**
 - 🏆 Active across **Multiple Competitive Programming Platforms**
-- 🎯 Aim: Build impactful products and join a top-tier technology company
+- 🎯 Goal: Build reliable products and grow as a software and AI engineer
 - 💬 Ask me about **DSA, Competitive Programming, and AI/ML**
 
 ---
@@ -27,6 +29,7 @@
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 
 **Tools & Core CS:**  
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white)
@@ -35,6 +38,7 @@
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![DSA](https://img.shields.io/badge/Data_Structures_%26_Algorithms-00599C?style=for-the-badge&logo=thealgorithms&logoColor=white)
 
 ---
 
@@ -53,7 +57,7 @@
 - [**AI Investment Research Agent**](https://github.com/Abhi2839/ai-investment-agent) – Analyzes companies and generates financial insights and risk assessments.
 - [**Loan Approval Prediction**](https://github.com/Abhi2839/Loan-Approval-Model) – Predicts loan approval outcomes using machine-learning models.
 - [**Student Dropout Analysis**](https://github.com/Abhi2839/student-dropout-analysis) – Identifies patterns associated with student dropout risk.
-- [**Portfolio Website**](https://github.com/Abhi2839/Portfolio) – Responsive personal portfolio built with HTML, CSS, and JavaScript.
+- [**Portfolio Website**](https://github.com/Abhi2839/Portfolio) – Personal project showcase for education, skills, certificates, and projects.
 
 ---
 
